@@ -29,7 +29,7 @@
 
 ### 데이터 살펴보기 (EDA)
 
-근거: 1차 독립 진행 브랜치 [`backup/태상-1201`](https://github.com/takkoyakki143/human-action-classification/tree/backup/%ED%83%9C%EC%83%81-1201)의 `01_eda.ipynb`, `02_preprocessing.ipynb`
+근거: 1차 독립 진행 브랜치 [`backup/태상-1201`](https://github.com/taetae-park/human-action-classification/tree/backup/%ED%83%9C%EC%83%81-1201)의 `01_eda.ipynb`, `02_preprocessing.ipynb`
 
 | 분할 | 장수 | 클래스별 구성 |
 |---|---|---|
@@ -76,7 +76,7 @@ human-action-classification/
 - [uv 공식 설치 안내](https://docs.astral.sh/uv/getting-started/installation/)에 따라 uv를 설치한 뒤, 프로젝트 폴더에서 의존성을 설치합니다.
 
 ```bash
-git clone https://github.com/takkoyakki143/human-action-classification.git
+git clone https://github.com/taetae-park/human-action-classification.git
 cd human-action-classification
 git checkout 태상
 uv sync
